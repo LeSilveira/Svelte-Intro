@@ -1,3 +1,5 @@
+@import '@fontsource/opendyslexic';
+
 *{
     position: relative;
     margin: 0;
@@ -11,8 +13,23 @@
     --accent: hotpink;
 }
 
+h1,
+p{
+    color: white;
+}
+
+a{
+    color:greenyellow;
+}
+
 body{
     color: var(--fg);
+    font-family: 'OpenDyslexic', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0px;
+    padding: 0px;
+    
 }
 
 input,
