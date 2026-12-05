@@ -32,6 +32,10 @@ body{
     
 }
 
+label{
+    color: var(--bg);
+}
+
 input,
 button{
     font: inherit;
@@ -40,8 +44,19 @@ button{
     justify-content: center;
     gap: 0.5rem;
     border: none;
+    padding: 0.3rem;
 }
 
 button{
     cursor: pointer;
+}
+
+.rounded{
+    border-radius: 9999px;
+    corner-shape: squircle;
+}
+
+.primary{
+    background-color: var(--accent);
+    color: var(--bg);
 }
