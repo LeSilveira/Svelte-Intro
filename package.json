@@ -50,6 +50,7 @@
 		"vitest-browser-svelte": "^3.1.0"
 	},
 	"dependencies": {
-		"@fontsource/opendyslexic": "^5.3.0"
+		"@fontsource/opendyslexic": "^5.3.0",
+		"valibot": "^1.6.0"
 	}
 }

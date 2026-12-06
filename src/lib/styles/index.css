@@ -45,6 +45,10 @@ button{
     gap: 0.5rem;
     border: none;
     padding: 0.3rem;
+
+    &[aria-invalid='true']:not(:focus){
+        outline: 3px solid red;
+    }
 }
 
 button{
@@ -59,4 +63,8 @@ button{
 .primary{
     background-color: var(--accent);
     color: var(--bg);
+}
+
+[role='alert']{
+    color: red;
 }
