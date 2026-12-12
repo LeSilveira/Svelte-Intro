@@ -12,7 +12,7 @@
 		{/each}
 
 		<label>
-			Sign in
+			Log in
 			<input {...login.fields.login.as('text')} class="rounded" />
 		</label>
 

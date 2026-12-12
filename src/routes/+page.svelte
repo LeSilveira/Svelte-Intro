@@ -1,2 +1,39 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<script>
+    import { logout, requireUser } from '#lib/auth.remote.ts';
+
+    const user = $derived(await requireUser());
+</script>
+
+<header></header>
+<main></main>
+
+<footer>
+    <div class="left">
+        <img src="{user?.avatar_url}" alt="{user?.display_name}'s Avatar image">
+        <form {...logout}>
+            <button>Log Out</button>
+        </form>
+    </div>
+</footer>
+
+<style>
+    footer{
+        display: flex;
+        bottom: 0;
+        padding: 1rem;
+
+        img{
+            width: 4rem;
+            height: 4rem;
+            border-radius: 9999px;
+            corner-shape: squircle;
+        }
+
+        .left{
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+</style>

@@ -11,6 +11,7 @@ export const user = sqliteTable('user', {
 	updated_at: integer('updated_at', { mode: 'timestamp' })
 		.notNull()
 		.$onUpdate(() => new Date())
+		.$defaultFn(() => new Date())
 });
 
 export const session = sqliteTable('session', {
