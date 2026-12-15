@@ -58,7 +58,7 @@ export const login = form(
 				display_name: 'test',
 				avatar_url:
 					'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAACXBIWXMAABYlAAAWJQFJUiTwAAAADElEQVQImWPIEfkPAAJvAYB6pUueAAAAAElFTkSuQmCC'
-			}).onConflictDoNothing;
+			}).onConflictDoNothing();
 
 			cookies.set('session_id', 'test', { path: '/' });
 			redirect(302, '/');
