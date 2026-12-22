@@ -1,4 +1,4 @@
-import { query } from '$app/server';
+import { form, query } from '$app/server';
 import * as v from 'valibot';
 import { requireUser } from './auth.remote';
 import { db } from './server/db';
@@ -15,3 +15,12 @@ export const getFiles = query(v.string(), async (parent) => {
 
 	return data;
 });
+
+export const uploadFiles = form(
+    v.object({
+        files: v.pipe(v.array(v.file()), v.minLength(1))
+    }),
+    async (data) => {
+        console.log(data);
+    }
+);

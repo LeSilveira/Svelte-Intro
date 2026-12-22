@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { getFiles } from '#lib/files.remote.ts';
-	import { File } from '#lib/server/db/schema.ts';
+	import type { File } from '#lib/server/db/schema.ts';
 
 	type FileData = typeof File.$inferSelect;
 </script>

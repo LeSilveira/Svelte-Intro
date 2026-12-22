@@ -23,5 +23,3 @@
 <div class="app">
 	{@render children()}
 </div>
-
-<DemoLinks />
