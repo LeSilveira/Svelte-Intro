@@ -1,5 +1,6 @@
 <script>
     import { logout, requireUser } from '#lib/auth.remote.ts';
+    import Files from './Files.svelte';
 
     const user = $derived(await requireUser());
 </script>

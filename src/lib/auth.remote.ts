@@ -16,8 +16,7 @@ export const getUser = query(async () => {
 	if (!session_id) return null;
 
 	if (dev && session_id === 'test') {
-		const [result] = await db.select().from(user).limit(1);
-		console.log(result);
+		const [result] = await db.select().from(user).where(eq(user.id, '123'));
 		return result ?? null;
 	}
 
@@ -39,7 +38,7 @@ export const getUser = query(async () => {
 
 export const requireUser = query(async () => {
 	const user = await getUser();
-	//if (!user) redirect(302, '/login');
+	if (!user) redirect(302, '/login');
 
 	return user;
 });

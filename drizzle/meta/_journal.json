@@ -8,6 +8,20 @@
       "when": 1796519139296,
       "tag": "0000_bored_ricochet",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797944779868,
+      "tag": "0001_complete_mikhail_rasputin",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797944859775,
+      "tag": "0002_chubby_moonstone",
+      "breakpoints": true
     }
   ]
 }
